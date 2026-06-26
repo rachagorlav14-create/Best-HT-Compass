@@ -1,4 +1,4 @@
-# Best HT Compass
+# HT Compass
 
 Premium hair-transplant planning and clinic-discovery app built with Next.js App Router, TypeScript, Tailwind CSS, shadcn-style UI primitives, Framer Motion, and Supabase/PostgreSQL-ready schema.
 
