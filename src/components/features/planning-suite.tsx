@@ -8,7 +8,6 @@ import {
   ClipboardCheck,
   DatabaseZap,
   Download,
-  FileSpreadsheet,
   Globe2,
   HeartPulse,
   Pill,
@@ -22,6 +21,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Checkbox } from "@/components/ui/checkbox";
+import { GooglePlacesSyncPanel } from "@/components/features/google-places-sync-panel";
 import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
@@ -30,7 +30,6 @@ import {
   adminModules,
   alertSymptoms,
   baldnessStages,
-  googlePlaceKeywords,
   mapViews,
   medications,
   preOpTimeline,
@@ -448,9 +447,6 @@ export function LearnModule() {
 }
 
 export function AdminDashboard() {
-  const [apiKeyConfigured, setApiKeyConfigured] = useState(false);
-  const [keyword, setKeyword] = useState(googlePlaceKeywords[0]);
-
   return (
     <div className="space-y-5">
       <DataHonestyStrip />
@@ -473,55 +469,7 @@ export function AdminDashboard() {
           </CardContent>
         </Card>
 
-        <Card>
-          <CardHeader>
-            <Badge variant={apiKeyConfigured ? "emerald" : "amber"}>{apiKeyConfigured ? "API key configured" : "Mock integration panel"}</Badge>
-            <CardTitle className="flex items-center gap-2">
-              <DatabaseZap className="size-5 text-gold" />
-              Google Places sync architecture
-            </CardTitle>
-            <CardDescription>Search and sync clinic names, addresses, phone, website, ratings, review count, maps URL, opening hours, and photos if allowed.</CardDescription>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            <label className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] p-3 text-sm text-muted-foreground">
-              <Checkbox checked={apiKeyConfigured} onChange={(event) => setApiKeyConfigured(event.target.checked)} />
-              Google Places API key configured
-            </label>
-            <div className="grid gap-4 sm:grid-cols-3">
-              <label className="grid gap-2 text-sm text-muted-foreground">
-                Country
-                <Input defaultValue="India" />
-              </label>
-              <label className="grid gap-2 text-sm text-muted-foreground">
-                City
-                <Input defaultValue="Hyderabad" />
-              </label>
-              <label className="grid gap-2 text-sm text-muted-foreground">
-                Keyword
-                <Select value={keyword} onChange={(event) => setKeyword(event.target.value)}>
-                  {googlePlaceKeywords.map((item) => (
-                    <option key={item}>{item}</option>
-                  ))}
-                </Select>
-              </label>
-            </div>
-            <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-sm leading-6 text-muted-foreground">
-              {apiKeyConfigured
-                ? `Ready to run a Places search for "${keyword}". Results should be stored in clinic_locations, api_sync_logs, clinic_reviews, and source audit tables.`
-                : "No API key present. Showing sample data only. Admin can add an API key placeholder, run sync/search, review candidates, and mark data confidence."}
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Button variant="secondary">
-                <DatabaseZap />
-                Run sync placeholder
-              </Button>
-              <Button variant="outline">
-                <FileSpreadsheet />
-                Import CSV placeholder
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
+        <GooglePlacesSyncPanel />
       </div>
       <Card>
         <CardHeader>

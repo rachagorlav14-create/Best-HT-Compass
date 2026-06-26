@@ -9,6 +9,18 @@ pnpm install
 pnpm dev
 ```
 
+## Google Places sync
+
+Google data will show as not synced until a server-side API key is configured.
+
+1. Enable Places API in Google Maps Platform.
+2. Copy `.env.example` to `.env.local`.
+3. Set `GOOGLE_PLACES_API_KEY`.
+4. Restart the Next.js dev server.
+5. Open Admin and click `Run Google sync`.
+
+The app uses the current Places Text Search endpoint and only imports fields returned by Google Places. Pricing, surgeon quality, outcomes, and clinic recommendations still require admin verification and are not inferred from Google ratings.
+
 ## What is included
 
 - Guest assessment flow with a clearly labeled mock/demo analysis engine
