@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 2%;
+  --foreground: 0 0% 96%;
+  --card: 210 29% 7%;
+  --card-foreground: 0 0% 96%;
+  --muted: 210 18% 13%;
+  --muted-foreground: 215 14% 66%;
+  --primary: 43 59% 60%;
+  --primary-foreground: 0 0% 5%;
+  --secondary: 172 66% 48%;
+  --secondary-foreground: 210 33% 6%;
+  --destructive: 0 76% 58%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 210 22% 19%;
+  --input: 210 22% 19%;
+  --ring: 172 66% 48%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: #050505;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(45, 212, 191, 0.16), transparent 34rem),
+    radial-gradient(circle at 90% 6%, rgba(214, 178, 94, 0.12), transparent 28rem),
+    linear-gradient(135deg, #050505 0%, #0b0f14 48%, #101820 100%);
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+::selection {
+  background: rgba(45, 212, 191, 0.32);
+  color: #fff;
+}
+
+@layer utilities {
+  .glass {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background:
+      linear-gradient(145deg, rgba(255, 255, 255, 0.085), rgba(255, 255, 255, 0.025)),
+      rgba(10, 15, 21, 0.72);
+    box-shadow: 0 22px 80px rgba(0, 0, 0, 0.34);
+    backdrop-filter: blur(20px);
+  }
+
+  .panel {
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    background:
+      linear-gradient(160deg, rgba(16, 24, 32, 0.92), rgba(5, 5, 5, 0.84)),
+      rgba(5, 5, 5, 0.76);
+    box-shadow: 0 22px 58px rgba(0, 0, 0, 0.28);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .aurora-border {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .aurora-border::before {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    background: linear-gradient(90deg, transparent, rgba(214, 178, 94, 0.26), rgba(45, 212, 191, 0.26), transparent);
+    opacity: 0.7;
+    pointer-events: none;
+    transform: translateX(-120%);
+    animation: sweep 5s ease-in-out infinite;
+  }
+}
