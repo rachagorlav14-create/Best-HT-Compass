@@ -63,8 +63,8 @@ function Legend({ color, label }: { color: string; label: string }) {
   );
 }
 
-export function ProgressRing({ value, label, tone = "teal" }: { value: number; label: string; tone?: "teal" | "gold" | "emerald" }) {
-  const color = tone === "gold" ? "#D6B25E" : tone === "emerald" ? "#34D399" : "#2DD4BF";
+export function ProgressRing({ value, label, tone = "teal" }: { value: number; label: string; tone?: "teal" | "gold" | "emerald" | "amber" | "red" }) {
+  const color = tone === "gold" ? "#D6B25E" : tone === "emerald" ? "#34D399" : tone === "amber" ? "#FCD34D" : tone === "red" ? "#FCA5A5" : "#2DD4BF";
   const circumference = 2 * Math.PI * 42;
   const offset = circumference - (value / 100) * circumference;
 

@@ -15,6 +15,8 @@ export const assessmentSchema = z.object({
   gender: z.enum(["Male", "Female"]),
   age: z.coerce.number().min(18).max(80),
   durationYears: z.coerce.number().min(0).max(40),
+  familyHistory: z.boolean(),
+  diffuse: z.boolean(),
   hairline: z.coerce.number().min(0).max(4),
   temple: z.coerce.number().min(0).max(4),
   frontal: z.coerce.number().min(0).max(4),
@@ -23,6 +25,14 @@ export const assessmentSchema = z.object({
   donorQuality: z.enum(["Low", "Medium", "High"]),
   hairThickness: z.enum(["Fine", "Medium", "Thick"]),
   desiredDensity: z.enum(["Conservative", "Balanced", "High"]),
+  previousHt: z.boolean(),
+  lossSpeed: z.enum(["Slow / stable", "Still progressing", "Sudden shedding"]),
+  patchyLoss: z.boolean(),
+  scalpSymptoms: z.boolean(),
+  medicalTrigger: z.boolean(),
+  medicationStatus: z.enum(["Not tried", "Doctor-prescribed, under 6 months", "Stable 6+ months", "Stopped / side effects"]),
+  expectationStyle: z.enum(["Natural conservative", "Maximum density", "Crown first", "Repair previous HT"]),
+  clinicPressure: z.boolean(),
 });
 
 export const medicationSchema = z.object({

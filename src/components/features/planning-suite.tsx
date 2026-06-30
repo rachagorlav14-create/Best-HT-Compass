@@ -32,6 +32,7 @@ import {
   baldnessStages,
   mapViews,
   medications,
+  patientDecisionGaps,
   preOpTimeline,
   recoveryTimeline,
   learnArticles,
@@ -419,6 +420,31 @@ export function LearnModule() {
   return (
     <div className="space-y-5">
       <DisclaimerBanner />
+      <Card>
+        <CardHeader>
+          <Badge variant="gold">Human decision gaps</Badge>
+          <CardTitle>What a real patient should know before booking</CardTitle>
+          <CardDescription>These cards explain the missing checks that matter before comparing price, packages, or Google ratings.</CardDescription>
+        </CardHeader>
+        <CardContent className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+          {patientDecisionGaps.map((gap, index) => (
+            <div key={gap.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+              <Badge variant={index % 2 === 0 ? "teal" : "amber"}>{gap.source}</Badge>
+              <h3 className="mt-3 text-base font-semibold text-white">{gap.title}</h3>
+              <div className="mt-4 space-y-3 text-sm leading-6 text-muted-foreground">
+                <p>
+                  <span className="font-medium text-white">Often missed: </span>
+                  {gap.missed}
+                </p>
+                <p>
+                  <span className="font-medium text-white">App action: </span>
+                  {gap.appAction}
+                </p>
+              </div>
+            </div>
+          ))}
+        </CardContent>
+      </Card>
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {learnArticles.map((article, index) => (
           <Card key={article}>
