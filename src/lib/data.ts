@@ -701,6 +701,39 @@ export const learnArticles = [
   "Questions to ask before booking",
 ];
 
+export const patientDecisionGaps = [
+  {
+    title: "Diagnosis before clinic shopping",
+    missed: "Sudden shedding, patchy loss, scalp pain, scaling, infection signs, or medical triggers can mimic transplantable pattern loss.",
+    appAction: "The assessment now routes these inputs to a dermatologist-first path instead of showing only a graft number.",
+    source: "AAD diagnosis guidance",
+  },
+  {
+    title: "Stability and medicine history",
+    missed: "A good HT plan depends on whether loss is still progressing and whether doctor-prescribed stabilization has been tried long enough.",
+    appAction: "The readiness panel asks loss speed and medication status, then warns when surgery timing is premature.",
+    source: "NHS and AAD treatment guidance",
+  },
+  {
+    title: "Donor reserve and future loss",
+    missed: "Patients often think in today-only density, but donor hair is finite and future hairline, mid-scalp, and crown loss compete for the same reserve.",
+    appAction: "Low donor, diffuse loss, previous HT, and crown-first goals now lower readiness and add donor-specific consultation questions.",
+    source: "Hair-restoration planning standards",
+  },
+  {
+    title: "Clinic safety over marketing",
+    missed: "Google ratings, discounts, and package prices do not prove surgeon involvement, sterile workflow, graft handling, or follow-up quality.",
+    appAction: "The app now asks about booking pressure and produces surgeon-role, graft-count, consent, and complication-policy questions.",
+    source: "ISHRS patient-safety guidance",
+  },
+  {
+    title: "Expectation fit",
+    missed: "Maximum-density promises, aggressive low hairlines, and crown-first plans can be risky when age, family history, or donor limits are unfavorable.",
+    appAction: "The assessment now flags unrealistic density goals and recommends conservative design when future loss risk is high.",
+    source: "HT consultation best practices",
+  },
+] as const;
+
 export const adminModules = [
   "Clinics",
   "Doctors",
