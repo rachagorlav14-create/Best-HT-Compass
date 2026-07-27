@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
+import { importGooglePlaces } from "@/lib/directory-store";
 import { googlePlacesFieldMask, type GooglePlaceClinic, type GooglePlacesSyncResponse } from "@/lib/google-places";
 
 export const runtime = "nodejs";
@@ -47,12 +48,14 @@ export async function POST(request: NextRequest) {
     city?: string;
     keyword?: string;
     maxResultCount?: number;
+    persist?: boolean;
   };
 
   const country = cleanText(body.country, "India");
   const city = cleanText(body.city, "Hyderabad");
   const keyword = cleanText(body.keyword, "hair transplant clinic");
   const maxResultCount = clamp(Number(body.maxResultCount ?? 8), 1, 20);
+  const persist = body.persist === true;
   const query = `${keyword} in ${city}, ${country}`;
 
   if (!apiKey) {
@@ -126,6 +129,8 @@ export async function POST(request: NextRequest) {
     };
   });
 
+  const persisted = persist && places.length > 0 ? await importGooglePlaces(places, { city, country, keyword }) : null;
+
   const response: GooglePlacesSyncResponse = {
     ok: true,
     configured: true,
@@ -137,8 +142,17 @@ export async function POST(request: NextRequest) {
     places,
     message:
       places.length > 0
-        ? "Google Places data synced into this admin review session. Persist these rows to Supabase after admin review."
+        ? persisted
+          ? `Google Places data synced and saved to the local HT Compass database. ${persisted.imported} record(s) imported; ${persisted.total} total clinic records available.`
+          : "Google Places data synced into this admin review session. Turn on Save results to local DB after admin review to persist them."
         : "Google Places returned no matching clinics for this query.",
+    persisted: persisted
+      ? {
+          imported: persisted.imported,
+          total: persisted.total,
+          updatedAt: persisted.updatedAt,
+        }
+      : null,
   };
 
   return NextResponse.json(response);

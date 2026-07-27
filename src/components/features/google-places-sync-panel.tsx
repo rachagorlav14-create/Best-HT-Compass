@@ -6,6 +6,7 @@ import { AlertTriangle, CheckCircle2, DatabaseZap, ExternalLink, FileSpreadsheet
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Select } from "@/components/ui/select";
 import { googlePlaceKeywords } from "@/lib/data";
@@ -17,6 +18,7 @@ export function GooglePlacesSyncPanel() {
   const [keyword, setKeyword] = useState(googlePlaceKeywords[0]);
   const [result, setResult] = useState<GooglePlacesSyncResponse | null>(null);
   const [isSyncing, setIsSyncing] = useState(false);
+  const [persist, setPersist] = useState(false);
 
   async function runSync() {
     setIsSyncing(true);
@@ -26,7 +28,7 @@ export function GooglePlacesSyncPanel() {
       const response = await fetch("/api/google-places/sync", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ country, city, keyword, maxResultCount: 8 }),
+        body: JSON.stringify({ country, city, keyword, maxResultCount: 8, persist }),
       });
       const payload = (await response.json()) as GooglePlacesSyncResponse;
       setResult(payload);
@@ -86,6 +88,14 @@ export function GooglePlacesSyncPanel() {
           {result?.query ? <p className="mt-2 text-xs text-muted-foreground">Query: {result.query}</p> : null}
         </div>
 
+        <label className="flex items-start gap-3 rounded-lg border border-white/10 bg-white/[0.04] p-3 text-sm text-muted-foreground">
+          <Checkbox checked={persist} onChange={(event) => setPersist(event.target.checked)} />
+          <span>
+            Save returned Google Places records to the local HT Compass database after this admin review session.
+            <span className="mt-1 block text-xs text-muted-foreground">Saved records remain labeled as Google Places synced and still need manual verification for prices, doctors, and outcomes.</span>
+          </span>
+        </label>
+
         {result && !result.ok ? (
           <div className="rounded-2xl border border-amber-300/20 bg-amber-300/10 p-4">
             <div className="flex gap-3">
@@ -111,6 +121,7 @@ export function GooglePlacesSyncPanel() {
               <Badge variant="emerald">{result.resultCount} Google result{result.resultCount === 1 ? "" : "s"}</Badge>
               <Badge variant="teal">Data confidence: Medium</Badge>
               <Badge variant="gold">Admin review required</Badge>
+              {result.persisted ? <Badge variant="emerald">Saved to local DB: {result.persisted.imported}</Badge> : null}
             </div>
             <div className="grid gap-3">
               {result.places.map((place) => (
@@ -154,7 +165,7 @@ export function GooglePlacesSyncPanel() {
           </Button>
           <Button variant="outline">
             <FileSpreadsheet />
-            Import CSV placeholder
+            Use CSV import below
           </Button>
         </div>
 

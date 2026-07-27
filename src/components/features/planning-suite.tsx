@@ -8,8 +8,10 @@ import {
   ClipboardCheck,
   DatabaseZap,
   Download,
+  FileSpreadsheet,
   Globe2,
   HeartPulse,
+  Loader2,
   Pill,
   Rotate3D,
   ShieldCheck,
@@ -471,6 +473,7 @@ export function AdminDashboard() {
 
         <GooglePlacesSyncPanel />
       </div>
+      <ClinicImportPanel />
       <Card>
         <CardHeader>
           <CardTitle>Audit log preview</CardTitle>
@@ -485,6 +488,75 @@ export function AdminDashboard() {
         </CardContent>
       </Card>
     </div>
+  );
+}
+
+function ClinicImportPanel() {
+  const [csv, setCsv] = useState(
+    "name,brand,city,state,country,procedures,price_low,price_high,package_low,package_high,consultation_fee,notes\nExample Hair Clinic,Example Brand,Hyderabad,Telangana,India,FUE|DHI|PRP/GFC,35,140,120000,560000,Needs verification,Manual source review pending",
+  );
+  const [isImporting, setIsImporting] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+
+  async function importCsv() {
+    setIsImporting(true);
+    setMessage(null);
+    try {
+      const response = await fetch("/api/admin/import/clinics", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ format: "csv", csv }),
+      });
+      const payload = (await response.json()) as { ok: boolean; imported?: number; total?: number; message?: string };
+      if (!response.ok || !payload.ok) throw new Error(payload.message ?? "Clinic import failed.");
+      setMessage(`Imported ${payload.imported ?? 0} clinic record(s). Directory now has ${payload.total ?? "updated"} records.`);
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "Clinic import failed.");
+    } finally {
+      setIsImporting(false);
+    }
+  }
+
+  return (
+    <Card>
+      <CardHeader>
+        <Badge variant="gold">Manual data import</Badge>
+        <CardTitle className="flex items-center gap-2">
+          <FileSpreadsheet className="size-5 text-gold" />
+          Clinic CSV importer
+        </CardTitle>
+        <CardDescription>
+          Use this for manually verified clinic details from websites, calls, invoices, or admin research. Imported records stay marked as needs verification unless explicitly reviewed.
+        </CardDescription>
+      </CardHeader>
+      <CardContent className="grid gap-4">
+        <Textarea value={csv} onChange={(event) => setCsv(event.target.value)} className="min-h-36 font-mono text-xs" />
+        <div className="grid gap-3 md:grid-cols-3">
+          {["procedures uses | separator", "prices are approximate planning ranges", "doctors/outcomes need separate verification"].map((item) => (
+            <div key={item} className="rounded-lg border border-white/10 bg-white/[0.04] p-3 text-xs leading-5 text-muted-foreground">
+              {item}
+            </div>
+          ))}
+        </div>
+        {message ? <p className="rounded-lg border border-teal/20 bg-teal/10 p-3 text-sm text-teal">{message}</p> : null}
+        <div className="flex flex-wrap gap-3">
+          <Button variant="secondary" onClick={importCsv} disabled={isImporting}>
+            {isImporting ? <Loader2 className="animate-spin" /> : <FileSpreadsheet />}
+            {isImporting ? "Importing..." : "Import clinic CSV"}
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() =>
+              setCsv(
+                "name,brand,city,state,country,procedures,price_low,price_high,package_low,package_high,consultation_fee,notes\nClinic Name,Brand Name,City,State,India,FUE|DHI|PRP/GFC,35,140,120000,560000,Needs verification,Add source notes here",
+              )
+            }
+          >
+            Reset template
+          </Button>
+        </div>
+      </CardContent>
+    </Card>
   );
 }
 

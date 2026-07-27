@@ -29,6 +29,11 @@ export type GooglePlacesSyncResponse =
       resultCount: number;
       places: GooglePlaceClinic[];
       message: string;
+      persisted: {
+        imported: number;
+        total: number;
+        updatedAt: string;
+      } | null;
     }
   | {
       ok: false;

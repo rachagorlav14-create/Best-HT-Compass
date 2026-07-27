@@ -1,0 +1,1137 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-27T20:40:03.936Z",
+  "clinics": [
+    {
+      "id": "saraswat-agra",
+      "name": "Saraswat Hospital Hair Transplant Centre",
+      "brand": "Saraswat Hospital",
+      "branch": "India branch profile pending verification",
+      "city": "Agra",
+      "state": "Uttar Pradesh",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 105000,
+      "packageHigh": 585000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "hairfree-hairgrow-ahmedabad",
+      "name": "Hairfree & Hairgrow Clinic",
+      "brand": "Hairfree & Hairgrow",
+      "branch": "India branch profile pending verification",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 105000,
+      "packageHigh": 585000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "ak-clinics-sample",
+      "name": "AK Clinics",
+      "brand": "AK Clinics",
+      "branch": "Sample branch",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 45,
+      "priceHigh": 160,
+      "packageLow": 145000,
+      "packageHigh": 640000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Sample doctor-led filter compatible entry"
+      ],
+      "cons": [
+        "Doctor-specific details pending"
+      ],
+      "redFlags": [
+        "Confirm who performs extraction, slit-making, and implantation"
+      ],
+      "notes": "Admin can replace with verified branch records."
+    },
+    {
+      "id": "cutis-bangalore",
+      "name": "Cutis Hair Transplant Centre",
+      "brand": "Cutis",
+      "branch": "India branch profile pending verification",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 45,
+      "priceHigh": 160,
+      "packageLow": 135000,
+      "packageHigh": 720000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "reviva-chandigarh",
+      "name": "Reviva Clinic",
+      "brand": "Reviva",
+      "branch": "India branch profile pending verification",
+      "city": "Chandigarh",
+      "state": "Chandigarh",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 40,
+      "priceHigh": 150,
+      "packageLow": 120000,
+      "packageHigh": 675000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "qht-sample",
+      "name": "QHT",
+      "brand": "QHT",
+      "branch": "Sample branch",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 30,
+      "priceHigh": 110,
+      "packageLow": 100000,
+      "packageHigh": 440000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Sample Chennai entry"
+      ],
+      "cons": [
+        "No synced review data"
+      ],
+      "redFlags": [
+        "Ask for OT hygiene and graft-handling process"
+      ],
+      "notes": "Use as directory seed data only."
+    },
+    {
+      "id": "radiance-chennai",
+      "name": "Radiance Hair Transplant Clinic",
+      "brand": "Radiance",
+      "branch": "India branch profile pending verification",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 125,
+      "packageLow": 105000,
+      "packageHigh": 562500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "dermaclinix-delhi",
+      "name": "Dermaclinix",
+      "brand": "Dermaclinix",
+      "branch": "India branch profile pending verification",
+      "city": "Delhi NCR",
+      "state": "Delhi NCR",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "DHI"
+      ],
+      "priceLow": 50,
+      "priceHigh": 180,
+      "packageLow": 150000,
+      "packageHigh": 810000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "eugenix-sync-ready",
+      "name": "Eugenix Hair Sciences",
+      "brand": "Eugenix",
+      "branch": "Branch support ready",
+      "city": "Delhi NCR",
+      "state": "Delhi NCR",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "Beard/body donor",
+        "PRP/GFC"
+      ],
+      "priceLow": 60,
+      "priceHigh": 220,
+      "packageLow": 180000,
+      "packageHigh": 900000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Known brand entry added for sync-readiness",
+        "Branch/location model supported"
+      ],
+      "cons": [
+        "Exact prices, reviews, and doctor involvement must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this sample data without direct consultation"
+      ],
+      "notes": "Visible as a sample/sync-ready brand. Admin should sync Google Places and verify branch-level data."
+    },
+    {
+      "id": "medlinks-sample",
+      "name": "MedLinks",
+      "brand": "MedLinks",
+      "branch": "Sample branch",
+      "city": "Delhi NCR",
+      "state": "Delhi NCR",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "Sapphire FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 50,
+      "priceHigh": 190,
+      "packageLow": 160000,
+      "packageHigh": 760000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Premium filter compatible sample entry"
+      ],
+      "cons": [
+        "No admin verification yet"
+      ],
+      "redFlags": [
+        "Compare package inclusions and follow-up policy"
+      ],
+      "notes": "Seed listing only."
+    },
+    {
+      "id": "advanced-grohair-sample",
+      "name": "Advanced GroHair",
+      "brand": "Advanced GroHair",
+      "branch": "Sample branch",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "Sapphire FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 120,
+      "packageLow": 120000,
+      "packageHigh": 480000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Sample city match for Hyderabad users"
+      ],
+      "cons": [
+        "Admin verification required"
+      ],
+      "redFlags": [
+        "Confirm whether the operating surgeon is present for key steps"
+      ],
+      "notes": "Approximate pricing is only a planning placeholder."
+    },
+    {
+      "id": "dr-madhu-hyderabad",
+      "name": "Dr. Madhu's Advanced Hair Transplant Centre",
+      "brand": "Dr. Madhu's",
+      "branch": "India branch profile pending verification",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 40,
+      "priceHigh": 140,
+      "packageLow": 120000,
+      "packageHigh": 630000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "hair-sure-hyderabad",
+      "name": "Hair Sure Hair Transplant Centre",
+      "brand": "Hair Sure",
+      "branch": "India branch profile pending verification",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 105000,
+      "packageHigh": 585000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "trichos-sample",
+      "name": "Trichos",
+      "brand": "Trichos",
+      "branch": "Sample branch",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 115000,
+      "packageHigh": 520000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Sample Hyderabad alternative"
+      ],
+      "cons": [
+        "Verification pending"
+      ],
+      "redFlags": [
+        "Ask for transparent graft counting and implantation protocol"
+      ],
+      "notes": "Seed listing only."
+    },
+    {
+      "id": "skin-and-shape-jaipur",
+      "name": "Skin and Shape Clinic",
+      "brand": "Skin and Shape",
+      "branch": "India branch profile pending verification",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 30,
+      "priceHigh": 115,
+      "packageLow": 90000,
+      "packageHigh": 517500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "blossom-kochi",
+      "name": "Blossom Hair Transplant Centre",
+      "brand": "Blossom",
+      "branch": "India branch profile pending verification",
+      "city": "Kochi",
+      "state": "Kerala",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 125,
+      "packageLow": 105000,
+      "packageHigh": 562500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "hairline-international-sample",
+      "name": "Hairline International",
+      "brand": "Hairline International",
+      "branch": "Sample branch",
+      "city": "Kochi",
+      "state": "Kerala",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "FUT",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 110000,
+      "packageHigh": 520000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "South India city coverage sample"
+      ],
+      "cons": [
+        "Branch data pending sync"
+      ],
+      "redFlags": [
+        "Verify donor management for larger sessions"
+      ],
+      "notes": "Use only as sample data."
+    },
+    {
+      "id": "enhance-kolkata",
+      "name": "Enhance Clinics",
+      "brand": "Enhance",
+      "branch": "India branch profile pending verification",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 40,
+      "priceHigh": 155,
+      "packageLow": 120000,
+      "packageHigh": 697500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "dhi-india-sample",
+      "name": "DHI India",
+      "brand": "DHI",
+      "branch": "Sample multi-city listing",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "DHI",
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 55,
+      "priceHigh": 180,
+      "packageLow": 160000,
+      "packageHigh": 720000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Procedure brand entry ready for location sync"
+      ],
+      "cons": [
+        "Ratings and price details not imported"
+      ],
+      "redFlags": [
+        "Verify surgeon involvement and package inclusions"
+      ],
+      "notes": "Sample listing for directory interaction only."
+    },
+    {
+      "id": "qr678-mumbai",
+      "name": "QR678 Hair Regrowth and Transplant Clinic",
+      "brand": "QR678",
+      "branch": "India branch profile pending verification",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 45,
+      "priceHigh": 165,
+      "packageLow": 135000,
+      "packageHigh": 742500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "assure-clinic-sample",
+      "name": "Assure Clinic",
+      "brand": "Assure Clinic",
+      "branch": "Sample branch",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 40,
+      "priceHigh": 140,
+      "packageLow": 130000,
+      "packageHigh": 560000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "Sample listing for comparison"
+      ],
+      "cons": [
+        "No live pricing or Google data"
+      ],
+      "redFlags": [
+        "Verify follow-up support and refund policy"
+      ],
+      "notes": "Directory seed entry."
+    },
+    {
+      "id": "la-densitae-pune",
+      "name": "La Densitae Hair Transplant Centre",
+      "brand": "La Densitae",
+      "branch": "India branch profile pending verification",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "PRP/GFC"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 105000,
+      "packageHigh": 585000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "dermatouch-surat",
+      "name": "Dermatouch Hair Transplant Clinic",
+      "brand": "Dermatouch",
+      "branch": "India branch profile pending verification",
+      "city": "Surat",
+      "state": "Gujarat",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI"
+      ],
+      "priceLow": 35,
+      "priceHigh": 130,
+      "packageLow": 105000,
+      "packageHigh": 585000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "vplant-vijayawada",
+      "name": "V Plant Advanced Hair Clinic",
+      "brand": "V Plant",
+      "branch": "India branch profile pending verification",
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "country": "India",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "PRP/GFC"
+      ],
+      "priceLow": 30,
+      "priceHigh": 115,
+      "packageLow": 90000,
+      "packageHigh": 517500,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Needs verification",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Seed list - Google Places not synced",
+      "verificationStatus": "Needs verification",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "India coverage seed for search and admin verification",
+        "Ready for Google Places/API enrichment"
+      ],
+      "cons": [
+        "Address, phone, ratings, doctor involvement, and pricing must be verified"
+      ],
+      "redFlags": [
+        "Do not book from this seed record without consultation and source review"
+      ],
+      "notes": "Seed record only. Use Google Places sync, clinic website review, and admin verification before showing as a trusted option."
+    },
+    {
+      "id": "international-turkey-sample",
+      "name": "Turkey Hair Restoration Clinic",
+      "brand": "International sample",
+      "branch": "Istanbul sync-ready",
+      "city": "Istanbul",
+      "state": "Istanbul",
+      "country": "Turkey",
+      "address": "Address pending Google Places sync",
+      "procedures": [
+        "FUE",
+        "DHI",
+        "Sapphire FUE",
+        "Beard/body donor"
+      ],
+      "priceLow": 40,
+      "priceHigh": 150,
+      "packageLow": 150000,
+      "packageHigh": 700000,
+      "consultationFee": "Needs verification",
+      "workflow": "Workflow needs verification",
+      "followUp": "Travel follow-up must be verified",
+      "rating": null,
+      "reviewCount": null,
+      "reviewSource": "Google Places not connected",
+      "verificationStatus": "Sample data",
+      "dataConfidence": "Low",
+      "lastSynced": "Not synced",
+      "lastVerified": "Pending",
+      "pros": [
+        "International comparison placeholder"
+      ],
+      "cons": [
+        "Travel, revision, and follow-up complexity"
+      ],
+      "redFlags": [
+        "Verify surgeon involvement, translator support, and aftercare"
+      ],
+      "notes": "Not a specific clinic. Used to test worldwide filters."
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doctor-pending-delhi",
+      "name": "Doctor name pending verification",
+      "clinic": "Eugenix Hair Sciences",
+      "city": "Delhi NCR",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "DHI",
+        "Beard/body donor"
+      ],
+      "involvement": "Surgeon involvement must be confirmed in consultation",
+      "reputation": "Reputation indicators require verified data, review quality, transparent results, and admin verification.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-pending-hyderabad",
+      "name": "Lead surgeon pending verification",
+      "clinic": "Advanced GroHair",
+      "city": "Hyderabad",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "Sapphire FUE",
+        "PRP/GFC"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, and implantation",
+      "reputation": "No ranking shown until verified source data is connected.",
+      "verification": "Sample data",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-pending-bangalore",
+      "name": "Doctor profile pending sync",
+      "clinic": "AK Clinics",
+      "city": "Bangalore",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "FUT",
+        "DHI"
+      ],
+      "involvement": "Doctor-led claim must be verified branch-by-branch",
+      "reputation": "Indicators are intentionally hidden until admin review.",
+      "verification": "Sample data",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-seed-hyderabad",
+      "name": "Doctor profile pending verification",
+      "clinic": "Dr. Madhu's Advanced Hair Transplant Centre",
+      "city": "Hyderabad",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "FUT"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, graft counting, and implantation",
+      "reputation": "No doctor ranking is shown until qualification, role, results transparency, and source data are verified.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-seed-delhi",
+      "name": "Surgeon profile pending verification",
+      "clinic": "Dermaclinix",
+      "city": "Delhi NCR",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "DHI"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, graft counting, and implantation",
+      "reputation": "No doctor ranking is shown until qualification, role, results transparency, and source data are verified.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-seed-pune",
+      "name": "Lead doctor pending verification",
+      "clinic": "La Densitae Hair Transplant Centre",
+      "city": "Pune",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "DHI"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, graft counting, and implantation",
+      "reputation": "No doctor ranking is shown until qualification, role, results transparency, and source data are verified.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-seed-bangalore",
+      "name": "Hair transplant surgeon pending verification",
+      "clinic": "Cutis Hair Transplant Centre",
+      "city": "Bangalore",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "FUT"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, graft counting, and implantation",
+      "reputation": "No doctor ranking is shown until qualification, role, results transparency, and source data are verified.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    },
+    {
+      "id": "doctor-seed-chandigarh",
+      "name": "Doctor profile pending verification",
+      "clinic": "Reviva Clinic",
+      "city": "Chandigarh",
+      "qualification": "Qualification pending admin verification",
+      "yearsExperience": "Needs verification",
+      "techniques": [
+        "FUE",
+        "FUT"
+      ],
+      "involvement": "Ask who performs extraction, slit-making, graft counting, and implantation",
+      "reputation": "No doctor ranking is shown until qualification, role, results transparency, and source data are verified.",
+      "verification": "Needs verification",
+      "confidence": "Low"
+    }
+  ],
+  "imports": [
+    {
+      "id": "seed-1785184803936-a3e3df",
+      "provider": "seed",
+      "status": "review-required",
+      "recordCount": 25,
+      "message": "Initial India-wide sync-ready clinic seed created. Verify every record before recommendation use.",
+      "createdAt": "2026-07-27T20:40:03.936Z"
+    }
+  ]
+}
